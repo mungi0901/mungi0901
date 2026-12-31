@@ -1,8 +1,8 @@
 # Mungi Jeong
 
-Computer science student at Yeungnam University. I write empirical finance papers and share a replication package for each one.
+I write empirical finance papers and share a replication package for each one.
 
-영남대학교에서 컴퓨터를 전공합니다. 금융 데이터를 다루는 논문을 쓰고, 재현 자료를 함께 공개합니다.
+금융 데이터를 다루는 논문을 쓰고, 재현 자료를 함께 공개합니다.
 
 ## Papers
 
